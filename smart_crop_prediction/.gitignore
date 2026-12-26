@@ -1,0 +1,36 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Raw dataset (Kaggle se download hogi, GitHub pe push nahi karni)
+data/raw/*.csv
+data/raw/*
+!data/raw/.gitkeep
+
+# Saved models (joblib artifacts)
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Environment variables & secrets
+.env
+*.env
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Jupyter (agar notebook use karo to)
+.ipynb_checkpoints/
+
+# Optional: agar reports/figures/ ko GitHub README mein dikhana hai to isko uncomment mat karna
+# reports/figures/*.png
